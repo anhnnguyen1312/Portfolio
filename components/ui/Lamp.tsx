@@ -1,9 +1,9 @@
-"use client";
-import React from "react";
-import { motion } from "motion/react";
-import { cn } from "@/utils/cn";
-import MagicButton from "@/components/ui/MargicButton";
-import { FaLocationArrow } from "react-icons/fa6";
+'use client';
+import React from 'react';
+import { motion } from 'motion/react';
+import { cn } from '@/utils/cn';
+import MagicButton from '@/components/ui/MargicButton';
+import { FaLocationArrow } from 'react-icons/fa6';
 
 export function Lamp() {
   return (
@@ -14,30 +14,24 @@ export function Lamp() {
         transition={{
           delay: 0.3,
           duration: 0.8,
-          ease: "easeInOut",
+          ease: 'easeInOut',
         }}
         className=" font-bold lg:text-2xl  md:text-xl text-lg text-center lg:max-w-[45vw] font-playfair mt-8 bg-gradient-to-br from-slate-300 to-slate-500 py-4 bg-clip-text   tracking-tight text-transparent "
       >
-                  {/* Crafted with Code, Designed with Passion */}
+        {/* Crafted with Code, Designed with Passion */}
 
         {/* <Experience/> */}
-         <div className="flex flex-col items-center pt-[20px]">
-        <h1 className=" text-purple font-bold lg:text-2xl md:text-xl text-lg text-center lg:max-w-[45vw]  font-playfair">
-        
-          Crafted with Code, Designed with Passion
-        </h1>
-        <p className=" font-bold md:mt-10 my-5 text-center  lg:text-lg md:text-md text-sm font-playfair">
-          Reach out to me today and Let&apos;s build something amazing together
-        </p>
-        <a href="mailto:anhnguyentl1312@gmail.com">
-          <MagicButton
-            title="Let's get in touch"
-            icon={<FaLocationArrow />}
-            position="right"
-          />
-        </a>
-      </div>
-       
+        <div className="flex flex-col items-center pt-[20px]">
+          <h1 className=" text-purple font-bold lg:text-2xl md:text-xl text-lg text-center lg:max-w-[45vw]  font-playfair">
+            Quality is not an afterthought — it&apos;s my mindset
+          </h1>
+          <p className=" font-bold md:mt-10 my-5 text-center  lg:text-lg md:text-md text-sm font-playfair">
+            Reach out to me today and Let&apos;s build something amazing together
+          </p>
+          <a href="mailto:anhnguyentl1312@gmail.com">
+            <MagicButton title="Let's get in touch" icon={<FaLocationArrow />} position="right" />
+          </a>
+        </div>
       </motion.h1>
     </LampContainer>
   );
@@ -53,18 +47,18 @@ export const LampContainer = ({
   return (
     <div
       className={cn(
-        "relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-slate-950 w-full rounded-md z-0",
+        'relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-slate-950 w-full rounded-md z-0',
         className
       )}
     >
       <div className="relative flex w-full flex-1 scale-y-125 items-center justify-center isolate z-0 ">
         <motion.div
-          initial={{ opacity: 0.5, width: "15rem" }}
-          whileInView={{ opacity: 1, width: "30rem" }}
+          initial={{ opacity: 0.5, width: '15rem' }}
+          whileInView={{ opacity: 1, width: '30rem' }}
           transition={{
             delay: 0.3,
             duration: 0.8,
-            ease: "easeInOut",
+            ease: 'easeInOut',
           }}
           style={{
             backgroundImage: `conic-gradient(var(--conic-position), var(--tw-gradient-stops))`,
@@ -75,12 +69,12 @@ export const LampContainer = ({
           <div className="absolute  w-40 h-[100%] left-0 bg-slate-950  bottom-0 z-20 [mask-image:linear-gradient(to_right,white,transparent)]" />
         </motion.div>
         <motion.div
-          initial={{ opacity: 0.5, width: "15rem" }}
-          whileInView={{ opacity: 1, width: "30rem" }}
+          initial={{ opacity: 0.5, width: '15rem' }}
+          whileInView={{ opacity: 1, width: '30rem' }}
           transition={{
             delay: 0.3,
             duration: 0.8,
-            ease: "easeInOut",
+            ease: 'easeInOut',
           }}
           style={{
             backgroundImage: `conic-gradient(var(--conic-position), var(--tw-gradient-stops))`,
@@ -94,29 +88,27 @@ export const LampContainer = ({
         <div className="absolute top-1/2 z-50 h-48 w-full bg-transparent opacity-10 backdrop-blur-md"></div>
         <div className="absolute inset-auto z-50 h-36 w-[28rem] -translate-y-1/2 rounded-full bg-cyan-500 opacity-50 blur-3xl"></div>
         <motion.div
-          initial={{ width: "8rem" }}
-          whileInView={{ width: "16rem" }}
+          initial={{ width: '8rem' }}
+          whileInView={{ width: '16rem' }}
           transition={{
             delay: 0.3,
             duration: 0.8,
-            ease: "easeInOut",
+            ease: 'easeInOut',
           }}
           className="absolute inset-auto z-30 h-36 w-64 -translate-y-[6rem] rounded-full bg-cyan-400 blur-2xl"
         ></motion.div>
         <motion.div
-          initial={{ width: "15rem" }}
-          whileInView={{ width: "30rem" }}
+          initial={{ width: '15rem' }}
+          whileInView={{ width: '30rem' }}
           transition={{
             delay: 0.3,
             duration: 0.8,
-            ease: "easeInOut",
+            ease: 'easeInOut',
           }}
           className="absolute inset-auto z-50 h-0.5 w-[30rem] -translate-y-[7rem] bg-cyan-400 "
         ></motion.div>
 
-        <div className="absolute inset-auto z-40 h-44 w-full -translate-y-[12.5rem] bg-slate-950 ">
-
-        </div>
+        <div className="absolute inset-auto z-40 h-44 w-full -translate-y-[12.5rem] bg-slate-950 "></div>
       </div>
 
       <div className="relative z-50 flex lg:-translate-y-80 md:-translate-y-40 flex-col items-center px-5">
